@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Online Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Quiz<span>Master</span></div>
+        <p>Test Your Knowledge</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section id="welcomeScreen" class="screen welcome-screen">
+            <div class="icon">🧠</div>
+            <h1>Welcome to QuizMaster!</h1>
+            <p>Challenge yourself and test your knowledge.</p>
+
+            <div class="quiz-info">
+                <div>
+                    <strong>10</strong>
+                    <span>Questions</span>
+                </div>
+                <div>
+                    <strong>4</strong>
+                    <span>Options</span>
+                </div>
+                <div>
+                    <strong>10</strong>
+                    <span>Points Each</span>
+                </div>
+            </div>
+
+            <button id="startButton" class="btn">Start Quiz</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quizScreen" class="screen quiz-screen hidden">
+            <div class="quiz-top">
+                <span id="questionCounter">Question 1 of 10</span>
+                <span id="scoreDisplay">Score: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <h2 id="questionText">Question appears here</h2>
+
+            <div id="optionsContainer" class="options-container"></div>
+
+            <button id="nextButton" class="btn" disabled>
+                Next Question
+            </button>
+        </section>
+
+        <!-- Result Section -->
+        <section id="resultScreen" class="screen result-screen hidden">
+            <div class="icon">🏆</div>
+            <h1>Quiz Completed!</h1>
+            <p id="resultMessage">Great job!</p>
+
+            <div class="result-card">
+                <span>Your Final Score</span>
+                <h2 id="finalScore">0 / 100</h2>
+                <p id="percentage">0%</p>
+            </div>
+
+            <button id="restartButton" class="btn">
+                Play Again
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 QuizMaster | Online Quiz Application</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
